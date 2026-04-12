@@ -1,0 +1,336 @@
+Create a modern developer portfolio website using a **playful but professional neobrutalist UI style**.
+
+The goal is to create a portfolio that feels bold, memorable, and friendly — but still suitable for professional engineering roles (Fullstack, Backend, DevOps).
+
+Avoid childish visuals. Keep it clean, structured, and readable.
+
+---
+
+VISUAL STYLE REQUIREMENTS
+
+Use **Neobrutalism UI with controlled playfulness**.
+
+Key Visual Rules:
+
+* Thick black borders (2px–3px)
+* Hard drop shadows (offset shadows, no blur)
+* Flat colors only (no gradients)
+* Rounded corners (10px–14px)
+* Minimal decorative elements
+* Strong visual hierarchy
+* Clean spacing
+* Professional layout structure
+* Playful accents only where needed
+
+Avoid:
+
+* Over-decorating
+* Too many colors
+* Childish illustrations
+* Messy layout
+
+---
+
+COLOR SYSTEM (Professional Playful)
+
+Background:
+#f5f5f5 (soft neutral gray)
+
+Primary:
+#f6b233 (warm yellow accent)
+
+Secondary:
+#5bc0be (calm teal)
+
+Accent:
+#ff6b6b (soft coral)
+
+Text:
+#222222
+
+Borders & Shadows:
+#222222
+
+Rule:
+Use bright colors only for highlights, buttons, and badges — not entire sections.
+
+---
+
+TYPOGRAPHY
+
+Heading Font:
+Poppins / Inter / Space Grotesk (Bold)
+
+Body Font:
+Inter / DM Sans
+
+Rules:
+
+* Large bold headings
+* Clear readable body text
+* Good line spacing
+* Professional readability first
+* Slight playful tone allowed in section titles
+
+---
+
+LAYOUT STRUCTURE
+
+SECTION 1 — HERO
+
+Large strong introduction.
+
+Content:
+
+Headline:
+"Hi, I'm [Your Name]"
+
+Subheadline:
+"Fullstack Developer | Backend Engineer | DevOps Engineer"
+
+Short description:
+One paragraph explaining your engineering focus.
+
+CTA Buttons:
+
+[ View Projects ]
+[ Contact Me ]
+
+Design:
+
+* Use bold typography
+* Add one playful badge (example: "Available for Projects")
+* Keep layout clean and centered
+
+---
+
+SECTION 2 — ABOUT ME (Large Card)
+
+Use one large neobrutalist card.
+
+Content:
+
+* Short biography
+* Core engineering strengths
+* Personal mission statement
+
+Add small highlight badges:
+
+Examples:
+
+Backend Systems
+Cloud Infrastructure
+Automation
+Scalable APIs
+
+---
+
+SECTION 3 — SKILLS (Card Grid)
+
+Use grid-based neobrutalist cards.
+
+Skill Categories:
+
+Frontend
+Backend
+DevOps
+Cloud
+Database
+
+Each card includes:
+
+* Category Title
+* Icon
+* Short description
+* Tech stack list
+
+Example:
+
+Backend:
+Go
+Python
+Node.js
+FastAPI
+PostgreSQL
+
+---
+
+SECTION 4 — FEATURED PROJECTS
+
+This section must be strong.
+
+Each project card contains:
+
+* Project name
+* Screenshot placeholder
+* Short description
+* Tech stack badges
+* Buttons:
+
+[ Live Demo ]
+[ View Code ]
+
+Hover Behavior:
+
+* Card slightly moves upward
+* Shadow offset increases
+
+---
+
+SECTION 5 — EXPERIENCE TIMELINE
+
+Display experience using stacked cards.
+
+Each card contains:
+
+* Job Title
+* Company
+* Duration
+* Key achievements
+
+Use small colored badges for:
+
+* Company names
+* Role types
+
+---
+
+SECTION 6 — CONTACT
+
+Use one large card.
+
+Include:
+
+* Email
+* GitHub
+* LinkedIn
+* Contact form
+
+Fields:
+
+Name
+Email
+Message
+
+Add minimal playful decoration.
+
+---
+
+SECTION 7 — FOOTER
+
+Simple and structured.
+
+Include:
+
+* Social links
+* Copyright
+* Short message
+
+---
+
+UI COMPONENT RULES
+
+CARDS:
+
+* Flat background
+* 2px border
+* Hard offset shadow
+* Rounded corners
+
+BUTTONS:
+
+* Thick border
+* Hard shadow
+* Slight movement on hover
+
+BADGES:
+
+* Small colorful labels
+* Black borders
+* Rounded corners
+
+---
+
+ANIMATION RULES
+
+Keep animations subtle.
+
+Allowed:
+
+* Hover movement
+* Shadow shift
+* Slight bounce
+
+Avoid:
+
+* Heavy animation
+* Complex transitions
+
+---
+
+TECHNICAL REQUIREMENTS
+
+Use:
+
+Next.js
+Tailwind CSS
+
+Requirements:
+
+* Fully responsive
+* Mobile-first design
+* Reusable components
+* Clean structure
+* Good performance
+* Accessible markup
+
+Create reusable components:
+
+Card
+Button
+Badge
+Section
+Navbar
+
+---
+
+CONTENT POSITIONING
+
+Focus portfolio positioning as:
+
+Fullstack Developer
+Backend Engineer
+DevOps Engineer
+
+Highlight technologies:
+
+Backend:
+Go
+Python
+Node.js
+FastAPI
+PostgreSQL
+Redis
+
+Frontend:
+React
+Next.js
+Tailwind
+
+DevOps:
+Docker
+Terraform
+AWS
+CI/CD
+Observability
+
+---
+
+OVERALL DESIGN TONE
+
+Professional engineer with strong technical depth.
+
+Confident. Clean. Memorable.
+
+Playful enough to stand out.
+Professional enough to be trusted.
